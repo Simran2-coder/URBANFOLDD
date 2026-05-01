@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanFold | Modern Essential Luxury</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700;900&display=swap"
+        rel="stylesheet">
+    <style>
+        /* Testimonials */
+        .testimonials {
+            background-color: var(--color-white);
+            overflow: hidden;
+        }
+
+        .testimonial-slider {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .testimonial-item {
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .testimonial-item.active {
+            display: block;
+        }
+
+        .testimonial-item p {
+            font-size: 1.5rem;
+            font-family: var(--font-heading);
+            font-style: italic;
+            margin-bottom: 2rem;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .author-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .author-info h4 {
+            font-size: 1rem;
+            margin: 0;
+            text-transform: none;
+            letter-spacing: 0;
+        }
+
+        .author-info span {
+            font-size: 0.8rem;
+            opacity: 0.6;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .slider-dots {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 2rem;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: var(--color-grey);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .dot.active {
+            background-color: var(--color-charcoal);
+            transform: scale(1.2);
+        }
+
+        @media (max-width: 768px) {
+            .categories-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .category-card {
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">URBANFOLD</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="testimonial.html">Testimonials</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 7H25" stroke="#333" stroke-width="2" stroke-linecap="round" />
+                        <path d="M5 15H25" stroke="#333" stroke-width="2" stroke-linecap="round" />
+                        <path d="M5 23H25" stroke="#333" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero"
+            style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('images/hero_banner.png');">
+            <div class="hero-content reveal">
+                <h1>Modern Essential Luxury</h1>
+                <p>Where Simplicity Speaks</p>
+                <a href="products.html" class="btn">Shop Collection</a>
+            </div>
+        </section>
+
+        <!-- About Preview -->
+        <section class="about-preview">
+            <div class="container" style="text-align: center; max-width: 800px;">
+                <h2 class="reveal">The UrbanFold Essence</h2>
+                <p class="reveal" style="margin-bottom: 2rem;">UrbanFold represents clean silhouettes, premium fabrics,
+                    and timeless designs crafted for modern men. We believe that true luxury lies in simplicity and the
+                    quality of every stitch.</p>
+                <a href="about.html" class="btn btn-outline reveal">Discover More</a>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories" style="background-color: var(--color-beige);">
+            <div class="container">
+                <div class="categories-grid">
+                    <div class="category-card reveal">
+                        <img src="images/home_category_everyday.png" alt="Everyday Minimal">
+                        <div class="category-info">
+                            <h3>Everyday Minimal Line</h3>
+                            <p>Comfortable yet polished essentials.</p>
+                        </div>
+                    </div>
+                    <div class="category-card reveal">
+                        <img src="images/home_category_luxury.png" alt="Luxury Formal">
+                        <div class="category-info">
+                            <h3>Luxury Formal Line</h3>
+                            <p>Sharp tailoring for executive presence.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- USP Section -->
+        <section class="usp">
+            <div class="container" style="text-align: center;">
+                <h2 class="reveal">Seamless Transition</h2>
+                <p class="reveal" style="font-size: 1.2rem; color: #666; font-style: italic;">"Clothing that transitions
+                    from casual day to formal evening effortlessly."</p>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="featured-products">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 3rem;" class="reveal">Featured Collection</h2>
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card reveal">
+                        <div class="product-img">
+                            <img src="images/home_product_1.png" alt="Minimal Tee">
+                        </div>
+                        <div class="product-details">
+                            <h3>Cloud Cotton Tee</h3>
+                            <p class="price">$55.00</p>
+                            <button class="btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="product-card reveal">
+                        <div class="product-img">
+                            <img src="images/blazer.webp" alt="Blazer">
+                        </div>
+                        <div class="product-details">
+                            <h3>Signature Blazer</h3>
+                            <p class="price">$320.00</p>
+                            <button class="btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="product-card reveal">
+                        <div class="product-img">
+                            <img src="images/chino.webp" alt="Chinos">
+                        </div>
+                        <div class="product-details">
+                            <h3>Essential Chino</h3>
+                            <p class="price">$95.00</p>
+                            <button class="btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Product 4 -->
+                    <div class="product-card reveal">
+                        <div class="product-img">
+                            <img src="images/wollen knit.webp" alt="Wool Sweater">
+                        </div>
+                        <div class="product-details">
+                            <h3>Merino Wool Knit</h3>
+                            <p class="price">$145.00</p>
+                            <button class="btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials" style="background-color: var(--color-beige);">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 4rem;" class="reveal">What They Say</h2>
+                <div class="testimonial-slider reveal">
+                    <div class="testimonial-item active">
+                        <p>"UrbanFold has redefined my wardrobe. The quality is unmatched, and the fit is perfect for
+                            both my meetings and weekend outings."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop"
+                                alt="James Wilson" class="author-img">
+                            <div class="author-info">
+                                <h4>James Wilson</h4>
+                                <span>Architect</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item">
+                        <p>"Finally, a brand that understands the essence of minimalism. Every piece feels premium and
+                            intentionally designed."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop"
+                                alt="Michael Chen" class="author-img">
+                            <div class="author-info">
+                                <h4>Michael Chen</h4>
+                                <span>Creative Director</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item">
+                        <p>"The formal line is sharp and modern. It transitions perfectly from the boardroom to an
+                            evening event."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop"
+                                alt="David Miller" class="author-img">
+                            <div class="author-info">
+                                <h4>David Miller</h4>
+                                <span>Executive</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slider-dots">
+                        <div class="dot active"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>URBANFOLD</h3>
+                    <p>Redefining modern masculinity through minimal design and premium craftsmanship.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="products.html">Collections</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>123 Luxury Ave, Manhattan, NY</p>
+                    <p>Email: hello@urbanfold.com</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to receive updates and exclusive offers.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">Join</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="copyright">
+                &copy; 2026 UrbanFold. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <!-- Chatbase Widget Component -->
+    <style>
+        #cb-widget-container {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 999999;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        #cb-toggle-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background-color: #000;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        #cb-toggle-btn:hover {
+            transform: scale(1.05);
+            background-color: #333;
+        }
+
+        #cb-toggle-btn svg {
+            width: 28px;
+            height: 28px;
+            fill: currentColor;
+        }
+
+        #cb-popup {
+            position: absolute;
+            bottom: 80px;
+            right: 0;
+            width: 400px;
+            height: 600px;
+            max-height: calc(100vh - 120px);
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(20px) scale(0.95);
+            pointer-events: none;
+            transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: flex;
+            flex-direction: column;
+            transform-origin: bottom right;
+        }
+
+        #cb-popup.is-open {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+            pointer-events: all;
+        }
+
+        #cb-header {
+            background: #ffffff;
+            padding: 12px 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #eaeaea;
+        }
+
+        #cb-header h3 {
+            margin: 0;
+            font-size: 16px;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+
+        #cb-close-btn {
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            border-radius: 4px;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        #cb-close-btn:hover {
+            background: #f0f0f0;
+            color: #000;
+        }
+
+        #cb-close-btn svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        #cb-iframe-container {
+            flex: 1;
+            width: 100%;
+            background: #f9f9f9;
+            position: relative;
+        }
+
+        .cb-loader {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #000;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            animation: cb-spin 1s linear infinite;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            margin-top: -12px;
+            margin-left: -12px;
+            z-index: 1;
+        }
+
+        @keyframes cb-spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        #cb-iframe-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            position: relative;
+            z-index: 2;
+        }
+
+        @media (max-width: 480px) {
+            #cb-popup {
+                width: calc(100vw - 40px);
+                height: 75vh;
+            }
+        }
+    </style>
+    <div id="cb-widget-container">
+        <div id="cb-popup">
+            <div id="cb-header">
+                <h3>Chat Support</h3>
+                <button id="cb-close-btn" aria-label="Close Chat">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div id="cb-iframe-container">
+                <div class="cb-loader"></div>
+            </div>
+        </div>
+        <button id="cb-toggle-btn" aria-label="Open Chat">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                </path>
+            </svg>
+        </button>
+    </div>
+    <script>
+        (function () {
+            const toggleBtn = document.getElementById('cb-toggle-btn');
+            const closeBtn = document.getElementById('cb-close-btn');
+            const popup = document.getElementById('cb-popup');
+            const iframeContainer = document.getElementById('cb-iframe-container');
+            const iframeUrl = "https://www.chatbase.co/chatbot-iframe/99CibjyFpkywEGw27foZn";
+            let iframeLoaded = false;
+            function toggleChat() {
+                const isOpen = popup.classList.contains('is-open');
+                if (!isOpen) {
+                    if (!iframeLoaded) {
+                        const iframe = document.createElement('iframe');
+                        iframe.src = iframeUrl;
+                        iframeContainer.appendChild(iframe);
+                        iframeLoaded = true;
+                    }
+                    popup.classList.add('is-open');
+                    toggleBtn.style.transform = 'scale(0)';
+                } else {
+                    closeChat();
+                }
+            }
+            function closeChat() {
+                popup.classList.remove('is-open');
+                toggleBtn.style.transform = 'scale(1)';
+            }
+            toggleBtn.addEventListener('click', toggleChat);
+            closeBtn.addEventListener('click', closeChat);
+        })();
+    </script>
+    <!-- End Chatbase Widget Component -->
+</body>
+
+</html>
